@@ -6,7 +6,7 @@ provider "azurerm" {
 #   resource_provider_registrations = "["Microsoft.Compute", "Microsoft.Network", "Microsoft.Storage"]"
   resource_provider_registrations = "none"
   client_id = "8f681668-0335-4224-85da-7599e2f5bcc0"
-  client_secret   = "GHz8Q~0gOd_PegtdW_6kY6ZA0iIR2Rd5C.xC_dr_"
+  client_secret   = ""
   subscription_id = "28e1e42a-4438-4c30-9a5f-7d7b488fd883"
 #   tenant_id = "84f1e4ea-8554-43e1-8709-f0b8589ea118"
 }
